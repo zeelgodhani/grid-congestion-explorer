@@ -1,0 +1,16 @@
+
+# 📦 requirements.txt
+
+streamlit
+folium
+pydeck
+networkx
+numpy
+pandas
+networkx
+fastapi
+uvicorn
+pydantic
+matplotlib
+
+
